@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-12-26",
+  "version": 0,
+  "series": [
+    {
+      "id": "hyrox_eu",
+      "shortLabel": "HYROX EU",
+      "fullTitle": "HYROX Europe 2026/27 Season",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "HYROX Season 9 • Official Calendar",
+      "accentHex": 4294956544,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    },
+    {
+      "id": "hyrox_global",
+      "shortLabel": "GLOBAL",
+      "fullTitle": "HYROX Global & World Championships 2027",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "Elite 15 & Worlds • Official Calendar",
+      "accentHex": 4278248959,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    },
+    {
+      "id": "crossfit",
+      "shortLabel": "CROSSFIT",
+      "fullTitle": "2027 CrossFit Games Season",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "Open → Quarterfinals → Semifinals → Games",
+      "accentHex": 4294922834,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    }
+  ]
+}
