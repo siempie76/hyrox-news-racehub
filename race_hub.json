@@ -1,45 +1,946 @@
 {
   "updatedAt": "2026-12-26",
-  "version": 0,
+  "version": 3,
   "series": [
     {
       "id": "hyrox_eu",
       "shortLabel": "HYROX EU",
-      "fullTitle": "HYROX Europe 2026/27 Season",
+      "fullTitle": "HYROX Elite 15 Men • 2026 Worlds",
       "calendarSeason": 2027,
-      "standingsSeason": 2027,
-      "standingsSubtitle": "HYROX Season 9 • Official Calendar",
-      "accentHex": 4294956544,
-      "rounds": [],
-      "standings": [],
-      "results": [],
-      "pastRaces": []
+      "standingsSeason": 2026,
+      "standingsSubtitle": "Stockholm World Championships • Final Results",
+      "accentHex": 4293972803,
+      "rounds": [
+        {
+          "round": 1,
+          "name": "HYROX Manchester",
+          "venue": "Manchester Central",
+          "location": "Manchester, UK",
+          "countryFlag": "🇬🇧",
+          "dateRange": "20–31 Jan 2027",
+          "startIso": "2027-01-20",
+          "endIso": "2027-01-31",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "notes": "Multi-day UK arena stop"
+        },
+        {
+          "round": 2,
+          "name": "HYROX Amsterdam",
+          "venue": "RAI Amsterdam",
+          "location": "Amsterdam, Netherlands",
+          "countryFlag": "🇳🇱",
+          "dateRange": "22–31 Jan 2027",
+          "startIso": "2027-01-22",
+          "endIso": "2027-01-31",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "notes": "Two weekend blocks (22–24 & 27–31 Jan)"
+        },
+        {
+          "round": 3,
+          "name": "HYROX Mechelen",
+          "venue": "Nekkerhal",
+          "location": "Mechelen, Belgium",
+          "countryFlag": "🇧🇪",
+          "dateRange": "3–7 Mar 2027",
+          "startIso": "2027-03-03",
+          "endIso": "2027-03-07",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU"
+        },
+        {
+          "round": 4,
+          "name": "HYROX Glasgow",
+          "venue": "SEC Glasgow",
+          "location": "Glasgow, UK",
+          "countryFlag": "🇬🇧",
+          "dateRange": "10–14 Mar 2027",
+          "startIso": "2027-03-10",
+          "endIso": "2027-03-14",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU"
+        },
+        {
+          "round": 5,
+          "name": "HYROX Rotterdam",
+          "venue": "Ahoy Rotterdam",
+          "location": "Rotterdam, Netherlands",
+          "countryFlag": "🇳🇱",
+          "dateRange": "1–4 Apr 2027",
+          "startIso": "2027-04-01",
+          "endIso": "2027-04-04",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU"
+        },
+        {
+          "round": 6,
+          "name": "HYROX Cologne",
+          "venue": "Koelnmesse",
+          "location": "Cologne, Germany",
+          "countryFlag": "🇩🇪",
+          "dateRange": "8–11 Apr 2027",
+          "startIso": "2027-04-08",
+          "endIso": "2027-04-11",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU"
+        },
+        {
+          "round": 7,
+          "name": "HYROX London Olympia",
+          "venue": "Olympia London",
+          "location": "London, UK",
+          "countryFlag": "🇬🇧",
+          "dateRange": "24 Apr – 2 May 2027",
+          "startIso": "2027-04-24",
+          "endIso": "2027-05-02",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "badge": "MAJOR",
+          "notes": "Major UK flagship weekend"
+        },
+        {
+          "round": 8,
+          "name": "HYROX Kraków",
+          "venue": "EXPO Kraków",
+          "location": "Kraków, Poland",
+          "countryFlag": "🇵🇱",
+          "dateRange": "7–9 May 2027",
+          "startIso": "2027-05-07",
+          "endIso": "2027-05-09",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU"
+        },
+        {
+          "round": 9,
+          "name": "HYROX Lyon",
+          "venue": "Eurexpo Lyon",
+          "location": "Lyon, France",
+          "countryFlag": "🇫🇷",
+          "dateRange": "12–16 May 2027",
+          "startIso": "2027-05-12",
+          "endIso": "2027-05-16",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "badge": "LCQ",
+          "notes": "Last Chance Qualifier cutoff for 2027 World Championships"
+        },
+        {
+          "round": 10,
+          "name": "HYROX Cardiff",
+          "venue": "Principality / Arena",
+          "location": "Cardiff, UK",
+          "countryFlag": "🇬🇧",
+          "dateRange": "20–29 May 2027",
+          "startIso": "2027-05-20",
+          "endIso": "2027-05-29",
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "notes": "After the 2027 Worlds qualification cutoff"
+        }
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "rider": "Dylan Scott",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "53:47 • World Champion",
+          "points": 100,
+          "gapToLeader": 0,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 2,
+          "rider": "Louis Osselaer",
+          "countryFlag": "🇧🇪",
+          "countryCode": "BEL",
+          "team": "54:02 • +0:15",
+          "points": 90,
+          "gapToLeader": 10,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 3,
+          "rider": "Tim Wenisch",
+          "countryFlag": "🇩🇪",
+          "countryCode": "GER",
+          "team": "54:04 • +0:17",
+          "points": 82,
+          "gapToLeader": 18,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 4,
+          "rider": "Charlie Botterill",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "54:04 • +0:17",
+          "points": 75,
+          "gapToLeader": 25,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 5,
+          "rider": "Hunter McIntyre",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "54:07 • +0:20",
+          "points": 69,
+          "gapToLeader": 31,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 6,
+          "rider": "Alexander Rončević",
+          "countryFlag": "🇦🇹",
+          "countryCode": "AUT",
+          "team": "54:18 • +0:31",
+          "points": 64,
+          "gapToLeader": 36,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 7,
+          "rider": "Rich Ryan",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "54:38 • +0:51",
+          "points": 59,
+          "gapToLeader": 41,
+          "seriesId": "hyrox_eu"
+        },
+        {
+          "position": 8,
+          "rider": "Luke Greer",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "54:43 • +0:56",
+          "points": 55,
+          "gapToLeader": 45,
+          "seriesId": "hyrox_eu"
+        }
+      ],
+      "results": [
+        {
+          "seriesId": "hyrox_eu",
+          "seriesShort": "HYROX EU",
+          "eventName": "HYROX London Elite 15 — Men",
+          "venue": "ExCeL London, UK",
+          "dateDisplay": "3 Dec 2026",
+          "season": 2026,
+          "sourceUrl": "https://results.hyrox.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Alexander Rončević",
+              "countryFlag": "🇦🇹",
+              "countryCode": "AUT",
+              "team": "Elite 15 Men",
+              "note": "52:28"
+            },
+            {
+              "position": 2,
+              "rider": "Hunter McIntyre",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Men",
+              "note": "52:42 (+0:14)"
+            },
+            {
+              "position": 3,
+              "rider": "Luke Greer",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Elite 15 Men",
+              "note": "52:46 (+0:18)"
+            },
+            {
+              "position": 4,
+              "rider": "Cole Learn",
+              "countryFlag": "🇨🇦",
+              "countryCode": "CAN",
+              "team": "Elite 15 Men",
+              "note": "52:56 (+0:28)"
+            },
+            {
+              "position": 5,
+              "rider": "Sean Noble",
+              "countryFlag": "🇮🇪",
+              "countryCode": "IRL",
+              "team": "Elite 15 Men",
+              "note": "52:58 (+0:30)"
+            }
+          ]
+        },
+        {
+          "seriesId": "hyrox_eu",
+          "seriesShort": "WORLDS",
+          "eventName": "HYROX World Championships 2026 — Elite 15 Men",
+          "venue": "Strawberry Arena, Stockholm",
+          "dateDisplay": "18–21 Jun 2026",
+          "season": 2026,
+          "sourceUrl": "https://results.hyrox.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Dylan Scott",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Men",
+              "note": "53:47"
+            },
+            {
+              "position": 2,
+              "rider": "Louis Osselaer",
+              "countryFlag": "🇧🇪",
+              "countryCode": "BEL",
+              "team": "Elite 15 Men",
+              "note": "54:02 (+0:15)"
+            },
+            {
+              "position": 3,
+              "rider": "Tim Wenisch",
+              "countryFlag": "🇩🇪",
+              "countryCode": "GER",
+              "team": "Elite 15 Men",
+              "note": "54:04 (+0:17)"
+            },
+            {
+              "position": 4,
+              "rider": "Charlie Botterill",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Elite 15 Men",
+              "note": "54:04 (+0:17)"
+            },
+            {
+              "position": 5,
+              "rider": "Hunter McIntyre",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Men",
+              "note": "54:07 (+0:20)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "hyrox_global",
       "shortLabel": "GLOBAL",
-      "fullTitle": "HYROX Global & World Championships 2027",
+      "fullTitle": "HYROX Elite 15 Women • 2026 Worlds",
       "calendarSeason": 2027,
-      "standingsSeason": 2027,
-      "standingsSubtitle": "Elite 15 & Worlds • Official Calendar",
-      "accentHex": 4278248959,
-      "rounds": [],
-      "standings": [],
-      "results": [],
-      "pastRaces": []
+      "standingsSeason": 2026,
+      "standingsSubtitle": "Stockholm World Championships • Final Results",
+      "accentHex": 4278237396,
+      "rounds": [
+        {
+          "round": 1,
+          "name": "HYROX Hong Kong",
+          "venue": "AsiaWorld-Expo",
+          "location": "Hong Kong",
+          "countryFlag": "🇭🇰",
+          "dateRange": "7–10 Jan 2027",
+          "startIso": "2027-01-07",
+          "endIso": "2027-01-10",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL",
+          "badge": "MAJOR",
+          "notes": "Early-season Asia-Pacific major"
+        },
+        {
+          "round": 2,
+          "name": "HYROX Noida (Delhi NCR)",
+          "venue": "India Expo Mart",
+          "location": "Noida, India",
+          "countryFlag": "🇮🇳",
+          "dateRange": "16–17 Jan 2027",
+          "startIso": "2027-01-16",
+          "endIso": "2027-01-17",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL"
+        },
+        {
+          "round": 3,
+          "name": "HYROX Osaka",
+          "venue": "INTEX Osaka",
+          "location": "Osaka, Japan",
+          "countryFlag": "🇯🇵",
+          "dateRange": "21–25 Jan 2027",
+          "startIso": "2027-01-21",
+          "endIso": "2027-01-25",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL"
+        },
+        {
+          "round": 4,
+          "name": "HYROX Minneapolis",
+          "venue": "Minneapolis Conv. Center",
+          "location": "Minneapolis, USA",
+          "countryFlag": "🇺🇸",
+          "dateRange": "7–9 May 2027",
+          "startIso": "2027-05-07",
+          "endIso": "2027-05-09",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL"
+        },
+        {
+          "round": 5,
+          "name": "HYROX San Diego",
+          "venue": "San Diego Conv. Center",
+          "location": "San Diego, USA",
+          "countryFlag": "🇺🇸",
+          "dateRange": "13–16 May 2027",
+          "startIso": "2027-05-13",
+          "endIso": "2027-05-16",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL",
+          "badge": "DEBUT",
+          "notes": "US debut stop & Last Chance Qualifier cutoff"
+        },
+        {
+          "round": 6,
+          "name": "HYROX Incheon",
+          "venue": "Songdo Convensia",
+          "location": "Incheon, South Korea",
+          "countryFlag": "🇰🇷",
+          "dateRange": "13–16 May 2027",
+          "startIso": "2027-05-13",
+          "endIso": "2027-05-16",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL",
+          "badge": "LCQ",
+          "notes": "Final qualification weekend for 2027 Worlds"
+        },
+        {
+          "round": 7,
+          "name": "HYROX Bengaluru",
+          "venue": "BIEC",
+          "location": "Bengaluru, India",
+          "countryFlag": "🇮🇳",
+          "dateRange": "19–23 May 2027",
+          "startIso": "2027-05-19",
+          "endIso": "2027-05-23",
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL"
+        },
+        {
+          "round": 8,
+          "name": "HYROX World Championships",
+          "venue": "AsiaWorld-Expo",
+          "location": "Hong Kong",
+          "countryFlag": "🇭🇰",
+          "dateRange": "10–13 Jun 2027",
+          "startIso": "2027-06-10",
+          "endIso": "2027-06-13",
+          "seriesId": "hyrox_global",
+          "seriesShort": "WORLDS",
+          "badge": "WORLDS",
+          "notes": "Season 9 World Championships — first time in Asia-Pacific"
+        }
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "rider": "Alyssa McElheny",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "56:59 • World Champion",
+          "points": 100,
+          "gapToLeader": 0,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 2,
+          "rider": "Joanna Wietrzyk",
+          "countryFlag": "🇦🇺",
+          "countryCode": "AUS",
+          "team": "57:14 • +0:15",
+          "points": 90,
+          "gapToLeader": 10,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 3,
+          "rider": "Sinéad Bent",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "57:24 • +0:25",
+          "points": 82,
+          "gapToLeader": 18,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 4,
+          "rider": "Calypso Sheridan",
+          "countryFlag": "🇦🇺",
+          "countryCode": "AUS",
+          "team": "58:16 • +1:17",
+          "points": 75,
+          "gapToLeader": 25,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 5,
+          "rider": "Lauren Weeks",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "58:47 • +1:48",
+          "points": 69,
+          "gapToLeader": 31,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 6,
+          "rider": "Lucy Procter",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "59:05 • +2:06",
+          "points": 64,
+          "gapToLeader": 36,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 7,
+          "rider": "Emilie Dahmen",
+          "countryFlag": "🇳🇱",
+          "countryCode": "NED",
+          "team": "1:00:04 • +3:05",
+          "points": 59,
+          "gapToLeader": 41,
+          "seriesId": "hyrox_global"
+        },
+        {
+          "position": 8,
+          "rider": "Lena Putters",
+          "countryFlag": "🇳🇱",
+          "countryCode": "NED",
+          "team": "1:00:09 • +3:10",
+          "points": 55,
+          "gapToLeader": 45,
+          "seriesId": "hyrox_global"
+        }
+      ],
+      "results": [
+        {
+          "seriesId": "hyrox_global",
+          "seriesShort": "GLOBAL",
+          "eventName": "HYROX London Elite 15 — Women",
+          "venue": "ExCeL London, UK",
+          "dateDisplay": "3 Dec 2026",
+          "season": 2026,
+          "sourceUrl": "https://results.hyrox.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Joanna Wietrzyk",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Elite 15 Women",
+              "note": "54:53"
+            },
+            {
+              "position": 2,
+              "rider": "Lauren Weeks",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Women",
+              "note": "55:49 (+0:56)"
+            },
+            {
+              "position": 3,
+              "rider": "Sinéad Bent",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Elite 15 Women",
+              "note": "56:22 (+1:29)"
+            },
+            {
+              "position": 4,
+              "rider": "Saskia Millard",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Elite 15 Women",
+              "note": "58:05 (+3:12)"
+            },
+            {
+              "position": 5,
+              "rider": "Rachael Wade",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Women",
+              "note": "58:25 (+3:32)"
+            }
+          ]
+        },
+        {
+          "seriesId": "hyrox_global",
+          "seriesShort": "DOUBLES",
+          "eventName": "HYROX World Championships 2026 — Elite 15 Doubles",
+          "venue": "Strawberry Arena, Stockholm",
+          "dateDisplay": "21 Jun 2026",
+          "season": 2026,
+          "sourceUrl": "https://results.hyrox.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Alexander Rončević & Tim Wenisch",
+              "countryFlag": "🇦🇹",
+              "countryCode": "AUT/GER",
+              "team": "Men's Pro Doubles",
+              "note": "48:57"
+            },
+            {
+              "position": 2,
+              "rider": "Jake Williamson & Hunter McIntyre",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR/USA",
+              "team": "Men's Pro Doubles",
+              "note": "49:32"
+            },
+            {
+              "position": 3,
+              "rider": "Rich Ryan & Pelayo Menendez Fernandez",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA/ESP",
+              "team": "Men's Pro Doubles",
+              "note": "49:34"
+            },
+            {
+              "position": 4,
+              "rider": "Charlie Botterill & Ollie Russell",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Men's Pro Doubles",
+              "note": "49:48"
+            },
+            {
+              "position": 5,
+              "rider": "Luke Greer & Harry Thompson",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Men's Pro Doubles",
+              "note": "50:18"
+            }
+          ]
+        },
+        {
+          "seriesId": "hyrox_global",
+          "seriesShort": "WORLDS",
+          "eventName": "HYROX World Championships 2026 — Elite 15 Women",
+          "venue": "Strawberry Arena, Stockholm",
+          "dateDisplay": "18–21 Jun 2026",
+          "season": 2026,
+          "sourceUrl": "https://results.hyrox.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Alyssa McElheny",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Women",
+              "note": "56:59"
+            },
+            {
+              "position": 2,
+              "rider": "Joanna Wietrzyk",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Elite 15 Women",
+              "note": "57:14 (+0:15)"
+            },
+            {
+              "position": 3,
+              "rider": "Sinéad Bent",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Elite 15 Women",
+              "note": "57:24 (+0:25)"
+            },
+            {
+              "position": 4,
+              "rider": "Calypso Sheridan",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Elite 15 Women",
+              "note": "58:16 (+1:17)"
+            },
+            {
+              "position": 5,
+              "rider": "Lauren Weeks",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Elite 15 Women",
+              "note": "58:47 (+1:48)"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "crossfit",
       "shortLabel": "CROSSFIT",
-      "fullTitle": "2027 CrossFit Games Season",
+      "fullTitle": "2026 CrossFit Games • Final Standings",
       "calendarSeason": 2027,
-      "standingsSeason": 2027,
-      "standingsSubtitle": "Open → Quarterfinals → Semifinals → Games",
+      "standingsSeason": 2026,
+      "standingsSubtitle": "San Jose, CA • 20 Scored Events",
       "accentHex": 4294922834,
-      "rounds": [],
-      "standings": [],
-      "results": [],
-      "pastRaces": []
+      "rounds": [
+        {
+          "round": 1,
+          "name": "CrossFit Open Registration",
+          "venue": "Online",
+          "location": "Worldwide",
+          "countryFlag": "🌍",
+          "dateRange": "7 Jan 2027",
+          "startIso": "2027-01-07",
+          "endIso": "2027-01-07",
+          "seriesId": "crossfit",
+          "seriesShort": "CROSSFIT",
+          "notes": "Registration opens for the 2027 season"
+        },
+        {
+          "round": 2,
+          "name": "2027 CrossFit Open",
+          "venue": "Online (3 weeks)",
+          "location": "Worldwide",
+          "countryFlag": "🌍",
+          "dateRange": "17 Feb – 8 Mar 2027",
+          "startIso": "2027-02-17",
+          "endIso": "2027-03-08",
+          "seriesId": "crossfit",
+          "seriesShort": "CROSSFIT",
+          "badge": "OPEN",
+          "notes": "3 weeks of worldwide online workouts"
+        },
+        {
+          "round": 3,
+          "name": "CrossFit Quarterfinals",
+          "venue": "Online",
+          "location": "Worldwide",
+          "countryFlag": "🌍",
+          "dateRange": "15–22 Mar 2027",
+          "startIso": "2027-03-15",
+          "endIso": "2027-03-22",
+          "seriesId": "crossfit",
+          "seriesShort": "CROSSFIT",
+          "notes": "Top 25% of individuals worldwide"
+        },
+        {
+          "round": 4,
+          "name": "CrossFit Semifinals",
+          "venue": "Regional Hubs",
+          "location": "Global",
+          "countryFlag": "🌍",
+          "dateRange": "Apr – Jun 2027",
+          "startIso": "2027-04-01",
+          "endIso": "2027-06-30",
+          "seriesId": "crossfit",
+          "seriesShort": "CROSSFIT",
+          "notes": "In-person & online Semifinals window"
+        },
+        {
+          "round": 5,
+          "name": "2027 CrossFit Games",
+          "venue": "Navarra Arena",
+          "location": "Pamplona, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "29 Jul – 1 Aug 2027",
+          "startIso": "2027-07-29",
+          "endIso": "2027-08-01",
+          "seriesId": "crossfit",
+          "seriesShort": "GAMES",
+          "badge": "GAMES",
+          "notes": "Historic first CrossFit Games held outside the United States"
+        }
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "rider": "Aimee Cringle (W)",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "Fittest Woman on Earth",
+          "points": 1394,
+          "gapToLeader": 0,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 1,
+          "rider": "James Sprague (M)",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "Fittest Man on Earth",
+          "points": 1318,
+          "gapToLeader": 0,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 2,
+          "rider": "Dallin Pepper (M)",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "Men's 2nd Overall",
+          "points": 1291,
+          "gapToLeader": 27,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 2,
+          "rider": "Emma Lawson (W)",
+          "countryFlag": "🇨🇦",
+          "countryCode": "CAN",
+          "team": "Women's 2nd Overall",
+          "points": 1258,
+          "gapToLeader": 136,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 3,
+          "rider": "Lucy Campbell (W)",
+          "countryFlag": "🇬🇧",
+          "countryCode": "GBR",
+          "team": "Women's 3rd Overall",
+          "points": 1229,
+          "gapToLeader": 165,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 3,
+          "rider": "Jay Crouch (M)",
+          "countryFlag": "🇦🇺",
+          "countryCode": "AUS",
+          "team": "Men's 3rd Overall",
+          "points": 1228,
+          "gapToLeader": 90,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 4,
+          "rider": "Justin Medeiros (M)",
+          "countryFlag": "🇺🇸",
+          "countryCode": "USA",
+          "team": "Men's 4th Overall",
+          "points": 1104,
+          "gapToLeader": 214,
+          "seriesId": "crossfit"
+        },
+        {
+          "position": 5,
+          "rider": "Ricky Garard (M)",
+          "countryFlag": "🇦🇺",
+          "countryCode": "AUS",
+          "team": "Men's 5th Overall",
+          "points": 1100,
+          "gapToLeader": 218,
+          "seriesId": "crossfit"
+        }
+      ],
+      "results": [
+        {
+          "seriesId": "crossfit",
+          "seriesShort": "GAMES",
+          "eventName": "2026 CrossFit Games — Men's Individual",
+          "venue": "San Jose, California",
+          "dateDisplay": "22–26 Jul 2026",
+          "season": 2026,
+          "sourceUrl": "https://games.crossfit.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "James Sprague",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Individual Men",
+              "points": 1318
+            },
+            {
+              "position": 2,
+              "rider": "Dallin Pepper",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Individual Men",
+              "points": 1291
+            },
+            {
+              "position": 3,
+              "rider": "Jay Crouch",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Individual Men",
+              "points": 1228
+            },
+            {
+              "position": 4,
+              "rider": "Justin Medeiros",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Individual Men",
+              "points": 1104
+            },
+            {
+              "position": 5,
+              "rider": "Ricky Garard",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Individual Men",
+              "points": 1100
+            }
+          ]
+        },
+        {
+          "seriesId": "crossfit",
+          "seriesShort": "GAMES",
+          "eventName": "2026 CrossFit Games — Women's Individual",
+          "venue": "San Jose, California",
+          "dateDisplay": "22–26 Jul 2026",
+          "season": 2026,
+          "sourceUrl": "https://games.crossfit.com/",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Aimee Cringle",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Individual Women",
+              "points": 1394
+            },
+            {
+              "position": 2,
+              "rider": "Emma Lawson",
+              "countryFlag": "🇨🇦",
+              "countryCode": "CAN",
+              "team": "Individual Women",
+              "points": 1258
+            },
+            {
+              "position": 3,
+              "rider": "Lucy Campbell",
+              "countryFlag": "🇬🇧",
+              "countryCode": "GBR",
+              "team": "Individual Women",
+              "points": 1229
+            },
+            {
+              "position": 4,
+              "rider": "Alex Gazan",
+              "countryFlag": "🇺🇸",
+              "countryCode": "USA",
+              "team": "Individual Women",
+              "points": 1041
+            },
+            {
+              "position": 5,
+              "rider": "Madeline Sturt",
+              "countryFlag": "🇦🇺",
+              "countryCode": "AUS",
+              "team": "Individual Women",
+              "points": 1026
+            }
+          ]
+        }
+      ]
     }
   ]
 }
